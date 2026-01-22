@@ -205,29 +205,106 @@ function confirmOrder() {
 }
 
 // Review Functionality
-document.getElementById("review-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    const reviewText = this.querySelector("textarea").value;
-    const starValue = this.querySelector("input[name='stars']:checked")?.value || 0;
 
-    if (!reviewText || starValue == 0) {
-        alert("Please fill out the review and select a star rating.");
+const stars = document.querySelectorAll('.star-rating i');
+let selectedStars = 0;
+
+// Hover & click logic
+stars.forEach(star => {
+    star.addEventListener('mouseover', () => {
+        const value = parseInt(star.dataset.value);
+        highlightStars(value);
+    });
+
+    star.addEventListener('click', () => {
+        selectedStars = parseInt(star.dataset.value);
+        highlightStars(selectedStars);
+    });
+
+    star.addEventListener('mouseout', () => {
+        highlightStars(selectedStars);
+    });
+});
+
+// Highlight stars function
+function highlightStars(count) {
+    stars.forEach(star => {
+        if (parseInt(star.dataset.value) <= count) {
+            star.classList.add('filled');
+            star.classList.remove('far');
+            star.classList.add('fas');
+        } else {
+            star.classList.remove('filled');
+            star.classList.remove('fas');
+            star.classList.add('far');
+        }
+    });
+}
+
+// Submit review dynamically
+const stars = document.querySelectorAll('.star-rating i');
+let selectedStars = 0;
+
+// Hover & click logic
+stars.forEach(star => {
+    star.addEventListener('mouseover', () => {
+        const value = parseInt(star.dataset.value);
+        highlightStars(value);
+    });
+
+    star.addEventListener('click', () => {
+        selectedStars = parseInt(star.dataset.value);
+        highlightStars(selectedStars);
+    });
+
+    star.addEventListener('mouseout', () => {
+        highlightStars(selectedStars);
+    });
+});
+
+// Function to highlight stars
+function highlightStars(count) {
+    stars.forEach(star => {
+        if (parseInt(star.dataset.value) <= count) {
+            star.classList.add('filled');
+            star.classList.remove('far');
+            star.classList.add('fas');
+        } else {
+            star.classList.remove('filled');
+            star.classList.remove('fas');
+            star.classList.add('far');
+        }
+    });
+}
+
+// Submit review dynamically
+document.getElementById('review-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const reviewText = this.querySelector('textarea').value;
+    const reviewerName = this.querySelector('#reviewer-name').value.trim();
+
+    if(selectedStars === 0){
+        alert("Please select a star rating!");
         return;
     }
 
-    // Create a new review element
-    const reviewSection = document.createElement("div");
-    reviewSection.classList.add("review");
-
-    reviewSection.innerHTML = `
-        <p>"${reviewText}"</p>
-        <div class="stars">${"&#9733;".repeat(starValue) + "&#9734;".repeat(5 - starValue)}</div>
-        <small>- Anonymous</small>
+    const reviewContainer = document.createElement('div');
+    reviewContainer.className = 'col-md-6';
+    reviewContainer.innerHTML = `
+        <div class="card p-3 shadow-sm mb-3 bg-dark text-warning">
+            <p>"${reviewText}"</p>
+            <div class="stars mb-2">
+                ${'<i class="fas fa-star"></i>'.repeat(selectedStars) + '<i class="far fa-star"></i>'.repeat(5-selectedStars)}
+            </div>
+            <p class="mb-0 text-muted">- ${reviewerName}</p>
+        </div>
     `;
 
-    // Append the review to the section
-    document.getElementById("reviews").appendChild(reviewSection);
+    document.getElementById('reviews-container').appendChild(reviewContainer);
 
     // Reset form
     this.reset();
+    selectedStars = 0;
+    highlightStars(0);
 });
+
