@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub - Fast Food Delivered Fast</title>
+    <!-- Bootstrap CSS -->
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- branded name font link -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap"rel="stylesheet">
+    <!-- burger icon -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <span class="brand-name">FOOD HUB</span>
+            <!-- Burger Icon -->
+            <i class="fas fa-hamburger me-2"></i>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active text-light" href="#menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#cart">Cart <i class="fas fa-shopping-cart"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+    </nav>
+    
+    <!-- Menu Section -->
+    <section id="menu" class="py-5">
+        <div class="container" id="Menus">
+            <h2 class="text-center mb-4">Our Menu <i class="fas fa-utensils"></i></h2>
+
+        <!-- Tab Navigation -->
+        <ul class="nav nav-pills" id="menuTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="burgers-tab" data-bs-toggle="tab" data-bs-target="#burgers" type="button" role="tab" aria-controls="burgers" aria-selected="true">Burgers🍔</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pizzas-tab" data-bs-toggle="tab" data-bs-target="#pizzas" type="button" role="tab" aria-controls="pizzas" aria-selected="false">Pizzas🍕</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="drinks-tab" data-bs-toggle="tab" data-bs-target="#drinks" type="button" role="tab" aria-controls="drinks" aria-selected="false">Drinks🥤</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="snacks-tab" data-bs-toggle="tab" data-bs-target="#snacks" type="button" role="tab" aria-controls="snacks" aria-selected="false">Snacks🍟</button>
+            </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content mt-4" id="menuTabContent">
+            <!-- Burgers Tab -->
+            <div class="tab-pane fade show active" id="burgers" role="tabpanel" aria-labelledby="burgers-tab">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Classic Burger</h5>
+                                <p class="price"><strong>$ 5.99</strong></p>
+                                <span class="badge bg-warning text-dark">Bestseller</span>
+                                <p class="card-text mt-2">Juicy beef patty, fresh veggies, and our signature sauce.</p>
+                                <button id="add-classic-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/cheese_burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Cheese Burger</h5>
+                                <p class="price"><strong>$ 7.99</strong></p>
+                                <span class="badge bg-danger text-dark">Popular</span>
+                                <p class="card-text mt-2">Double beef patties, melted cheddar cheese, crispy bacon, and tangy pickles.</p>
+                                <button id="add-cheese-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/double_trouble_burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Double Trouble Burger</h5>
+                                <p class="price"><strong>$ 8.49</strong></p>
+                                <p class="card-text mt-2 mb-4">Twice the patties, twice the cheese, and double the delight! Dare to take on the ultimate burger challenge.</p>
+                                <button id="add-double-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/veggie_supreme_burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Veggie Supreme Burger</h5>
+                                <p class="price"><strong>$ 5.49</strong></p>
+                                <p class="card-text mt-2">Grilled veggie patty, avocado slices, lettuce, tomato, and a light herb sauce.</p>
+                                <button id="add-veggie-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/mushroom_swiss_burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Mushroom Swiss Burger</h5>
+                                <p class="price"><strong>$ 6.99</strong></p>
+                                <p class="card-text mt-2">Savor the earthy flavors of sautéed mushrooms and creamy Swiss cheese.</p>
+                                <button id="add-mushroom-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/chicken_burger.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Spicy Chicken Burger</h5>
+                                <p class="price"><strong>$ 6.49</strong></p>
+                                <p class="card-text mt-2">Crispy chicken fillet, spicy mayo, jalapeños, and fresh slaw.</p>
+                                <button id="add-chicken-burger" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- pizzas tab-->
+            <div class="tab-pane fade" id="pizzas" role="tabpanel" aria-labelledby="pizza-tab">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/cheese_pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Cheese Pizza</h5>
+                                <p class="price"><strong>$ 8.99</strong></p>
+                                <span class="badge bg-warning text-dark">Bestseller</span>
+                                <p class="card-text mt-2">Loaded with mozzarella and a crispy crust.</p>
+                                <button id="add-cheese-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/pepperoni_feast_pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Pepperoni Feast Pizza</h5>
+                                <p class="price"><strong>$ 11.49</strong></p>
+                                <p class="card-text mt-2 mb-4">Loaded with premium pepperoni and extra mozzarella cheese.</p>
+                                <button id="add-pepperoni-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/BBQ Chicken Pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">BBQ Chicken Pizza</h5>
+                                <p class="price"><strong>$ 12.99</strong></p>
+                                <p class="card-text mt-2 mb-4">Smoky BBQ chicken, red onions, and a blend of mozzarella and cheddar.</p>
+                                <button id="add-bbq-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/margherita_pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Margherita Pizza</h5>
+                                <p class="price"><strong>$ 9.99</strong></p>
+                                <p class="card-text mt-2">Classic tomato sauce, fresh mozzarella, and basil leaves.</p>
+                                <button id="add-margherita-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/veggie_delight_pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Veggie Delight Pizza</h5>
+                                <p class="price"><strong>$ 10.49</strong></p>
+                                <p class="card-text mt-2">Bell peppers, olives, mushrooms, onions, and cherry tomatoes.</p>
+                                <button id="add-veggie-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/Hawaiian Pizza.jpg" class="card-img-top" alt="Pizza">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Hawaiian Pizza</h5>
+                                <p class="price"><strong>$ 11.99</strong></p>
+                                <p class="card-text mt-2">Juicy pineapple, and gooey mozzarella on a perfectly baked crust.</p>
+                                <button id="add-hawaiian-pizza" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- drinks tab -->
+            <div class="tab-pane fade" id="drinks" role="tabpanel" aria-labelledby="drink-tab">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/sodas.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Sodas</h5>
+                                <p class="price"><strong>$ 1.99</strong>(500ml Can)</p>
+                                <p class="card-text mt-2">Choose to order</p>
+                                <button id="add-coka-cola" class="btn btn-danger">Coka-cola</button>
+                                <button id="add-pepsi" class="btn btn-primary text-danger">Pepsi</button>
+                                <button id="add-sprite" class="btn btn-success text-warning">Sprite</button>
+                                <button id="add-fanta" class="btn text-primar">Fanta</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/juices.jpg" class="card-img-top" alt="Fries">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Juices</h5>
+                                <p class="price"><strong>$ 2.99</strong></p>
+                                <p class="card-text mt-2">Freshly squeezed, pulpy goodness.</p>
+                                <button id="add-lemon" class="btn">Lemon</button>
+                                <button id="add-avocado" class="btn">Avocado</button>
+                                <button id="add-orange" class="btn">Orange</button>
+                                <button id="add-apple" class="btn">Apple</button>
+                                <button id="add-pineapple" class="btn mt-2">Pineapple</button>
+                                <button id="add-kiwi" class="btn mt-2">Kiwi</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/milkshakes.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Milkshakes</h5>
+                                <p class="price"><strong>$ 4.49</strong></p>
+                                <p class="card-text mt-2">Creamy and Smooth, a perfect treat.</p>
+                                <button id="add-strawberry" class="btn btn-theme">Strawberry</button>
+                                <button id="add-chocolate" class="btn btn-theme">Chocolate</button>
+                                <button id="add-vanilla" class="btn btn-theme">Vanilla</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Snacks tab -->
+            <div class="tab-pane fade" id="snacks" role="tabpanel" aria-labelledby="snacks-tab">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/fries.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Crispy Fries</h5>
+                                <p class="price"><strong>$ 3.49</strong></p>
+                                <span class="badge bg-success text-dark">Fan's Fav</span>
+                                <p class="card-text mt-2">Golden fries, lightly salted, served with ketchup.</p>
+                                <button id="add-fries" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/mozzarella.jpg" class="card-img-top" alt="Fries">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Mozzarella Sticks</h5>
+                                <p class="price"><strong>$ 3.99</strong></p>
+                                <p class="card-text mt-2 mb-5">Breaded mozzarella sticks with marinara dipping sauce.</p>
+                                <button id="add-mozzarella" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/buffalo_wings.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Buffalo Wings</h5>
+                                <p class="price"><strong>$ 6.99</strong></p>
+                                <p class="card-text mt-2 mb-5">Hot & Spicy, BBQ, or Garlic Parmesan wings (6 pcs).</p>
+                                <button id="add-wings" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/onion_rings.jpg" class="card-img-top" alt="Burger">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Onion Rings</h5>
+                                <p class="price"><strong>$ 3.49</strong></p>
+                                <p class="card-text mt-2">Crispy onion rings served with ranch dressing.</p>
+                                <button id="add-rings" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card menu-card">
+                            <img src="img/bread.jpg" class="card-img-top" alt="Fries">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Garlic Bread</h5>
+                                <p class="price"><strong>$ 4.49</strong></p>
+                                <p class="card-text mt-2">Warm garlic bread topped with melted cheese.</p>
+                                <button id="add-bread" class="btn btn-theme">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="cart" class="py-5 bg-secondary">
+        <div class="container">
+            <h2 class="text-center mb-4">Your Cart <i class="fas fa-shopping-cart"></i></h2>
+            <p class="text-center">Your selected items will appear here.</p>
+
+            <ul id="cart-items" class="list-group"></ul>
+            <p id="cart-total" class="mt-3"></p>
+            
+            <div class="text-center">
+                <button id="checkout-button" class="btn btn-theme me-2">Proceed to Checkout</button>
+                <button id="continue-button" class="btn btn-theme">Continue Ordering</button>
+            </div>
+
+            <!-- Placeholder for cart functionality -->
+        </div>
+    </section>
+    
+    <!-- Checkout Modal -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-dark">
+                    <h5 class="modal-title" id="checkoutModalLabel">Order Summary</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body bg-secondary ">
+                    <ul id="modal-cart-items" class="list bg-dark"></ul>
+                    <p id="modal-cart-total" class="mt-3"></p>
+                </div>
+                <div class="modal-footer bg-dark">
+                    <button type="button" class="btn btn-success" onclick="confirmOrder()">Confirm Order</button>
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <!-- About Us Section -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase">About FoodHub</h5>
+                    <p>FoodHub is your go-to destination for delicious fast food made fresh. We offer a wide range of burgers, pizzas, snacks, and more to satisfy your cravings.</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Us -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <h5 class="text-uppercase">Contact Us</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Foodie Street, Burger Town, USA</p>
+                    <p><i class="fas fa-phone-alt me-2"></i>+1 234 567 890</p>
+                    <p><i class="fas fa-envelope me-2"></i>support@foodhub.com</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Bottom -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p class="mb-0">&copy; 2025 FoodHub. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    
+        <!-- Bootstrap JS -->
+        <script src="bootstrap.bundle.min.js"></script>
+        <!-- other links -->
+        <script src="script.js"></script>
+</body>
+</html>

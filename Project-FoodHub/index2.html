@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub - Fast Food Delivered Fast</title>
+    <!-- Bootstrap CSS -->
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="fonts.css" rel="stylesheet">
+    <!-- burger icon -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-name">FOOD HUB</span>
+                <!-- Burger Icon -->
+                <i class="fas fa-hamburger me-2"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active text-light" href="#index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <h1 class="welcome-text">Welcome to <span class="brand-name">FOOD HUB!</span></h1>
+        <p>Your cravings, delivered fast!</p>
+        <a href="menu.html" class="btn-menu">Explore Menu</a>
+    </section>
+
+    <!-- Popular menu -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Popular Menu <i class="fas fa-utensils"></i></h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card menu-card">
+                        <img src="img/burger.jpg" class="card-img-top" alt="Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Classic Burger</h5>
+                            <span class="badge bg-warning text-dark">Bestseller</span>
+                            <p class="card-text">Juicy beef patty, fresh veggies, and our signature sauce.</p>
+                            <a href="menu.html" class="btn btn-theme">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card menu-card">
+                        <img src="img/cheese_pizza.jpg" class="card-img-top" alt="Pizza">
+                        <div class="card-body">
+                            <h5 class="card-title">Cheese Pizza</h5>
+                            <span class="badge bg-warning text-dark">Bestseller</span>
+                            <p class="card-text mt-2 mb-4">Loaded with mozzarella and a crispy crust.</p>
+                            <a href="menu.html" class="btn btn-theme mt-2">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card menu-card">
+                        <img src="img/fries.jpg" class="card-img-top" alt="Fries">
+                        <div class="card-body">
+                            <h5 class="card-title">Crispy Fries</h5>
+                            <span class="badge bg-success text-dark">Fan's Fav</span>
+                            <p class="card-text mt-2 mb-4">Golden fries served with ketchup and mayo.</p>
+                            <a href="menu.html" class="btn btn-theme mt-2">Order Now!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section id="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review">
+            <p>"The food was absolutely amazing! Will definitely order again."</p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <small class="text-warning">- John Doe</small>
+        </div>
+        <div class="review">
+            <p>"Loved the Hawaiian pizza! Great service too."</p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <small class="text-warning">- Jane Smith</small>
+        </div>
+        <form id="review-form">
+            <h3>Leave a Review</h3>
+            <textarea class="bg-secondary text-warning" placeholder="Write your review here..." required></textarea>
+            <div class="star-rating">
+                <label>
+                    <input type="radio" name="stars" value="1">
+                    <i class="fas fa-star"></i>
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="2">
+                    <i class="fas fa-star"></i>
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="3">
+                    <i class="fas fa-star"></i>
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="4">
+                    <i class="fas fa-star"></i>
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="5">
+                    <i class="fas fa-star"></i>
+                </label>
+            </div>
+            <button type="submit">Submit Review</button>
+        </form>
+    </section>
+    
+    <!-- About us -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Us</h2>
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button bg-dark text-warning" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            <strong>Welcome to FoodHub!</strong>
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show bg-secondary text-warning" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>At FoodHub,</strong> we believe great food has the power to bring people together.
+                            That’s why we’re passionate about serving delicious, freshly made meals that satisfy your
+                            cravings and leave you smiling with every bite. From juicy burgers to cheesy pizzas,
+                            refreshing drinks, and irresistible snacks, we’ve got something for everyone.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-warning" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Our Mission
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse bg-secondary text-warning" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>Our mission is simple:</strong> to deliver the ultimate fast food experience with
+                            high-quality ingredients, exciting flavors, and exceptional service. We’re here to transform
+                            your meal into a moment of joy—quick, fresh, and just the way you like it.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-warning" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Our Story
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse bg-secondary text-warning" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>FoodHub began as a small burger joint with a big dream:</strong> to create a place
+                            where food lovers could enjoy their favorite meals without compromise. Over the years, we’ve
+                            grown into a trusted hub for fast, flavorful, and fun dining. Whether you’re grabbing a
+                            quick lunch, sharing a pizza with friends, or treating yourself to a late-night snack,
+                            FoodHub is here to serve up happiness.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-warning" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            What Makes Us Special?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse bg-secondary text-warning" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p><strong>Freshness First:</strong> From classic burgers to innovative pizzas and hearty
+                                snacks, our menu caters to all tastes.</p>
+                            <p><strong>Something for Everyone:</strong> Every ingredient is handpicked for quality,
+                                ensuring every dish is packed with flavor.</p>
+                            <p><strong>Fast and Friendly Service: </strong>We’re committed to making your dining
+                                experience quick and enjoyable.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-warning" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Our Values
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse bg-secondary text-warning" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p><strong>Quality:</strong> Fresh, flavorful, and consistently delicious food.</p>
+                            <p><strong>Sustainability:</strong> We strive to make environmentally friendly choices whenever possible.</p>
+                            <p><strong>Community: </strong>We’re more than a restaurant—we’re part of your neighborhood.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <form>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control bg-secondary text-warning" placeholder="Your Name"
+                            required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="email" class="form-control bg-secondary text-warning" placeholder="Your Email"
+                            required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control bg-secondary text-warning" rows="4" placeholder="Your Message"
+                        required></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="btn btn-theme">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <!-- About Us Section -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase">About FoodHub</h5>
+                    <p>FoodHub is your go-to destination for delicious fast food made fresh. We offer a wide range of
+                        burgers, pizzas, snacks, and more to satisfy your cravings.</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Us -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <h5 class="text-uppercase">Contact Us</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>No.247 Banyardala Road, Yangon, Myanmar</p>
+                    <p><i class="fas fa-phone-alt me-2"></i>+9 976 729 677</p>
+                    <p><i class="fas fa-envelope me-2"></i>support@foodhub.com</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Bottom -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p class="mb-0">&copy; 2025 FoodHub. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap.bundle.min.js"></script>
+    <!-- other links -->
+    <script src="script.js"></script>
+</body>
+
+</html>
